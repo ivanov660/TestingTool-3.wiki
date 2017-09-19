@@ -3,7 +3,8 @@ TestingTool-3 wiki!
 * [Загрузка результатов тестов в формате JUnit](https://github.com/ivanov660/TestingTool-3/wiki/Конфигурация-тестирование-3.0)
 * [Менеджер сценарного теста](https://github.com/ivanov660/TestingTool-3/wiki/Менеджер-сценарного-теста)
 * [Менеджер выполнения теста вручную](https://github.com/ivanov660/TestingTool-3/wiki/Менеджер-выполнения-теста-вручную)
-* **Плагины**
+
+ **Плагины**
 *    [Allure Skin](https://github.com/ivanov660/TestingTool-3/wiki/Allure-Skin)
 *    [Jenkins Skin](https://github.com/ivanov660/TestingTool-3/wiki/Jenkins-Skin)
 *    [Загрузка результатов тестов в формате Allure](https://github.com/ivanov660/TestingTool-3/wiki/Загрузка-результатов-тестов-в-формате-Allure) 
