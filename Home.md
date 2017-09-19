@@ -1,6 +1,6 @@
 TestingTool-3 wiki!
 
-* [Загрузка результатов тестов в формате JUnit](https://github.com/ivanov660/TestingTool-3/wiki/Конфигурация-тестирование-3.0)
+* [Конфигурация-тестирование-3.0](https://github.com/ivanov660/TestingTool-3/wiki/Конфигурация-тестирование-3.0)
 * [Менеджер сценарного теста](https://github.com/ivanov660/TestingTool-3/wiki/Менеджер-сценарного-теста)
 * [Менеджер выполнения теста вручную](https://github.com/ivanov660/TestingTool-3/wiki/Менеджер-выполнения-теста-вручную)
 
