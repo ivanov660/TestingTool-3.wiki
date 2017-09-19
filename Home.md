@@ -2,7 +2,7 @@
 
 * [Конфигурация-тестирование-3.0](https://github.com/ivanov660/TestingTool-3/wiki/Конфигурация-тестирование-3.0)
 * [Менеджер сценарного теста](https://github.com/ivanov660/TestingTool-3/wiki/Менеджер-сценарного-теста)
-* [Менеджер выполнения чек-лист тестов](https://github.com/ivanov660/TestingTool-3/wiki/Менеджер выполнения чек-лист тестов)
+* [Менеджер выполнения чек-лист тестов](https://github.com/ivanov660/TestingTool-3/wiki/Менеджер-выполнения-чек-лист-тестов)
 
  **Плагины**
 *    [Allure Skin](https://github.com/ivanov660/TestingTool-3/wiki/Allure-Skin)
