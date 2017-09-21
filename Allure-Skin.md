@@ -7,14 +7,14 @@ _назад к [Оглавлению](https://github.com/ivanov660/TestingTool-3
 * _**Обзор**_ - основная информация по результату теста в упрощенном виде
 ![Обзор](http://testingtool.ru/images/allure-skin/allure-skin-overview.png)
 
-* _**Дефекты и баги**_ - представляет собой два списка с фильтрами по багам тестов и провалами тестирования.
+* _**Дефекты и баги**_ - представляет собой два списка с фильтрами по ошибкам и провалами тестов.
 ![Баги и дефекты](http://testingtool.ru/images/allure-skin/allure-skin-bugs-and-defects.png)
 
 * _**xUnit детализация выполнения тестов**_ - позволяет просмотреть детализацию выполнения тестов до уровня тестовых случаев и шагов.
 ![xUnit детализация выполнения тестов](http://testingtool.ru/images/allure-skin/allure-skin-xUnit-detail-information.png)
 
 * _**Графики**_ - отображают информацию по результату тестирования в наглядном виде.
-![Баги и дефекты](http://testingtool.ru/images/allure-skin/allure-skin-bugs-and-defects.png)
+![Графики](http://testingtool.ru/images/allure-skin/allure-skin-graphics.png)
 
 * _**Календарь истории**_ - отображает информацию по результатам тестирования в сравнении с предыдущими проверками (регрессионные графики)
 ![История выполнения тестов](http://testingtool.ru/images/allure-skin/allure-skin-calendar.png)
