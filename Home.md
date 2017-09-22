@@ -6,7 +6,7 @@
 * [Менеджер сценарного теста](https://github.com/ivanov660/TestingTool-3/wiki/Менеджер-сценарного-теста)
 * [Менеджер выполнения чек-лист тестов](https://github.com/ivanov660/TestingTool-3/wiki/Менеджер-выполнения-чек-лист-тестов)
 
- **Плагины**
+**Плагины**
 *    [Allure Skin](https://github.com/ivanov660/TestingTool-3/wiki/Allure-Skin)
 *    [Jenkins Skin](https://github.com/ivanov660/TestingTool-3/wiki/Jenkins-Skin)
 *    [Загрузка результатов тестов в формате Allure](https://github.com/ivanov660/TestingTool-3/wiki/Загрузка-результатов-тестов-в-формате-Allure) 
@@ -15,3 +15,6 @@
 *    Конструктор создания задания выполнения теста
 *    Конструктор создания задания выполнения проверки
 *    Конструктор создания UI теста с загрузкой начальных данных и удалением по завершении
+
+**Другое**
+Демо база
