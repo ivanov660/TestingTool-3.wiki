@@ -10,3 +10,5 @@ _назад к [[Оглавлению|home]]_
 ![Управление заданиями](http://testingtool.ru/images/jenkins-skin/clock-jenkins-skin.png)
 
 * _**Лог выполненных заданий**_ - отображает лог событий выполнения заданий
+
+![Лог выполненных заданий](http://testingtool.ru/images/jenkins-skin/log-jenkins-skin.png)
