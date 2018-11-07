@@ -6,7 +6,7 @@ _назад к [[Оглавлению|Home]]_
 
 **Расположение**
 
-Версия доступна по адресу: [Extern automation UI](https://testingtool.ru/externautomationui/ExternAutomationUI.zip)
+Версия доступна по адресу: [External-user-interface-testing-tool](https://testingtool.ru/external-user-interface-testing-tool/external-user-interface-testing-tool.zip)
 
 **Ограничения**
 
