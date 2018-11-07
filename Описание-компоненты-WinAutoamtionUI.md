@@ -7,6 +7,7 @@ _назад к [[Оглавлению|Home]]_
 **Расположение**
 
 Версия доступна по адресу: [External-user-interface-testing-tool](https://testingtool.ru/external-user-interface-testing-tool/external-user-interface-testing-tool.zip)
+
 Страничка проекта по адресу: [Описание инструмента тестирования](https://testingtool.ru/external-user-interface-testing-tool-winautomationui/)
 
 **Ограничения**
